@@ -1,2 +1,0 @@
-# DataSense
-Java SpingBoot + ReactJs
